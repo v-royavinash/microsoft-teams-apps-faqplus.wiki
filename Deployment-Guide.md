@@ -161,12 +161,12 @@ Select the existing Azure subscription and Choose language resource which create
 
 Skip the step, "Create a new language resource", because the script that you deployed in Step 2 "Deploy to your Azure subscription" already created the language service. Proceed directly to the next step, by selecting the already create language resource.
 
-![Custom Question Answering](./Images/create-question-answering.png)
+![Custom Question Answering](https://raw.githubusercontent.com/v-royavinash/microsoft-teams-apps-faqplus/master/Wiki/Images/create-question-answering.png)
 
 Create a new Custom Question Answering project with the same name which was entered in the Step 2.
-![Create Custom Question Answering Project](./Images/create-question-answering-project.png)
+![Create Custom Question Answering Project](https://raw.githubusercontent.com/v-royavinash/microsoft-teams-apps-faqplus/master/Wiki/Images/create-question-answering-project.png)
 
-![Create Custom Question Answering Project](./Images/create-question-answering-project-2.png)
+![Create Custom Question Answering Project](https://raw.githubusercontent.com/v-royavinash/microsoft-teams-apps-faqplus/master/Wiki/Images/create-question-answering-project-2.png)
 
 ### Multi-Turn Enablement
 With the new updates to the FAQ Plus app template, the knowledge base can now support multi-turn conversations. 
